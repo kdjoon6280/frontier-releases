@@ -1,8 +1,8 @@
 {
   "packageName": "kr.djgs.frontier",
-  "versionCode": 2,
-  "versionName": "0.2.0",
+  "versionCode": 3,
+  "versionName": "0.3.0",
   "apkUrl": "https://github.com/kdjoon6280/frontier-releases/releases/latest/download/Frontier.apk",
-  "sizeBytes": 22931032,
-  "sha256": "5b005681d7e3e0a6bdb8c766e1cc23fe6dd7436c6b882ac266613946799bb3a5"
+  "sizeBytes": 22955608,
+  "sha256": "1a638fdad140b35890324e2f950adb2c15da7d8f82b6d51b0a205ecc15774fe9"
 }
